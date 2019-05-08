@@ -1,7 +1,8 @@
 # Background
 # Systematic Conservation Planning with Marxan Web
+## Achieving conservation targets 
 ## Making Marxan more accessible
-## Marxan Registry
+## Sharing results with the conservation community
 # Tutorial 1: Case study from British Columbia
 # Tutorial 2: Creating a simple project in 4 steps
 # Projects
