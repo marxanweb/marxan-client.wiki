@@ -1,3 +1,4 @@
+# Architecture
 # Installation
 ## Windows
 ## Linux
